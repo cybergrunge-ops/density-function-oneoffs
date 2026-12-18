@@ -1,1 +1,8 @@
-
+{"type":"minecraft:spline","spline":{"coordinate":"cgharmony:oneoffs/useful_functions/simple_spline_fold/ssf_knob","points":[
+ {"location":-1,"derivative":0,"value":{"coordinate":"cgharmony:oneoffs/useful_functions/simple_spline_fold/ssf_input","points":[
+  {"location":-1,"value":-1,"derivative":1},
+  {"location":1,"value":1,"derivative":1}]}},
+ {"location":1,"derivative":0,"value":{"coordinate":"cgharmony:oneoffs/useful_functions/simple_spline_fold/ssf_input","points":[
+  {"location":-1,"value":1,"derivative":-1},
+  {"location":0,"value":0,"derivative":0},
+  {"location":1,"value":1,"derivative":1}]}}]}}
